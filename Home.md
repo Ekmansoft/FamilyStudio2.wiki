@@ -14,8 +14,6 @@ The goal in the development has not been on the basic parts such as entering peo
 * Comparing whole trees from any source. Suspicious matches can easily be compared for easy manual transfer between the trees.
 * Sanity check of any tree to a limited number of generations up to 19 generations, or an infinite number of generations. Note that this can take quite some time if running against a web tree and many generations are selected.
 
-For a ready-built version, see http://endian.net/FamilyStudio/publish.htm
-
 Todo: It doesn't have that great support for presenting trees in different forms, etc..
 
 ## Getting Started
@@ -23,7 +21,9 @@ TODO: Guide users through getting your code up and running on their own system. 
 
 ## Installation process
 
-For using the geni.com interface, you need to create a geni app key at https://www.geni.com/platform/developer/apps This app key includes an app id and an app secret that needs to be entered in the registry as strings at HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppId HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppSecret
+Go to http://endian.net/FamilyStudio/publish.htm and start installation
+
+If you want to use the geni.com interface, you need to create a geni app key at https://www.geni.com/platform/developer/apps This app key includes an app id and an app secret that needs to be entered in the registry as strings at HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppId HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppSecret
 Software dependencies
 
 ## Latest releases
