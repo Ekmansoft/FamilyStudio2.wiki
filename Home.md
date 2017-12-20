@@ -26,7 +26,7 @@ Go to http://endian.net/FamilyStudio/publish.htm and start installation
 3. * Select any gedcom file
 4. * Details from the import process will be stored in a file named after the gedcom file, but with ending .txt
 
-## Preparations for using the program towards geni.com
+## Preparations for first use of geni.com interface.
 1. * Create a geni app key at https://www.geni.com/platform/developer/apps 
 2. * The app key includes an App Id and an app secret 
 3. * Start regedit.exe
