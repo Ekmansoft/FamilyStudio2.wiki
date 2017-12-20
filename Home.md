@@ -33,7 +33,7 @@ Go to http://endian.net/FamilyStudio/publish.htm and start installation
 4. * Create string value HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppId and enter the App Id
 5. * Create string value HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppSecret and enter your App Secret
 
-## Opening the geni.com world tree
+## Opening the Geni.com world tree (Geni.com account needed)
 1. * Select File->Open Web->Geni.com
 2. * Enter he credentials you normally use when logging into Geni.com
 3. * Press Authorize
