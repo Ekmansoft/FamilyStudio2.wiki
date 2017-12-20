@@ -20,7 +20,7 @@ Todo: It doesn't have that great support for presenting trees in different forms
 
 Go to http://endian.net/FamilyStudio/publish.htm and start installation
 
-## Opening a gedcom file.
+## Opening a gedcom file as a tree.
 1. * Select File->New File (Ctrl+N)
 2. * Select File->Import
 3. * Select any gedcom file
@@ -32,6 +32,18 @@ Go to http://endian.net/FamilyStudio/publish.htm and start installation
 3. * Start regedit.exe
 4. * Create string value HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppId and enter the App Id
 5. * Create string value HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppSecret and enter your App Secret
+
+## Opening the geni.com world tree
+1. * Select File->Open Web->Geni.com
+2. * Enter he credentials you normally use when logging into Geni.com
+3. * Press Authorize
+
+## Finding matches between any two trees (gedcom or Geni.com)
+1. * Open two trees (geni or gedcom) as described above.
+2. * Select Tools->Compare Trees
+3. * Select a gedcom tree in the first drop-down box.
+4. * Select the second tree (gedcom or geni) in the seciond drop down box.
+5. * Press the Compare button
 
 ## Software dependencies
 
