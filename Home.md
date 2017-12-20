@@ -16,15 +16,24 @@ The goal in the development has not been on the basic parts such as entering peo
 
 Todo: It doesn't have that great support for presenting trees in different forms, etc..
 
-## Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-
 ## Installation process
 
 Go to http://endian.net/FamilyStudio/publish.htm and start installation
 
-If you want to use the geni.com interface, you need to create a geni app key at https://www.geni.com/platform/developer/apps This app key includes an app id and an app secret that needs to be entered in the registry as strings at HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppId HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppSecret
-Software dependencies
+## Opening a gedcom file.
+1. * Select File->New File (Ctrl+N)
+2. * Select File->Import
+3. * Select any gedcom file
+4. * Details from the import process will be stored in a file named after the gedcom file, but with ending .txt
+
+## Preparations for using the program towards geni.com
+1. * Create a geni app key at https://www.geni.com/platform/developer/apps 
+2. * The app key includes an App Id and an app secret 
+3. * Start regedit.exe
+4. * Create string value HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppId and enter the App Id
+5. * Create string value HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppSecret and enter your App Secret
+
+## Software dependencies
 
 ## Latest releases
 
