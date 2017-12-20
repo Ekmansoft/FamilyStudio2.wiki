@@ -42,7 +42,7 @@ Go to http://endian.net/FamilyStudio/publish.htm and start installation
 1. * Open two trees (geni or gedcom) as described above.
 2. * Select Tools->Compare Trees
 3. * Select a gedcom tree in the first drop-down box.
-4. * Select the second tree (gedcom or geni) in the seciond drop down box.
+4. * Select the second tree (gedcom or geni) in the second drop down box.
 5. * Press the Compare button
 6. * (Note that this can also be used to find duplicates by selecting the same gedcom in both drop-down boxes)
 
@@ -54,6 +54,20 @@ Go to http://endian.net/FamilyStudio/publish.htm and start installation
 5. * Select the number of descendants you want to check from each ancestor (0-3 recommended).
 6. * Optional: Press Settings and select the settings you want to use for your analysis.
 7. * Press Analyze (This will take some time, especially using a web data source such as geni.com, so starting with around 5 generations of ancestors and and 2 generations descendants could be a good idea).
+8. * Progress will be shown at the bottom. 
+9. * People or families with improvement potential will be shown in the list on the right sorted by the relation to the start person.
+
+## Finding the blood relation between two people in a tree
+1. * Open a tree (geni or gedcom) as described above.
+2. * Select the first person you want to check.
+3. * Select Tools->Select Home Person
+4. * Enter the name of the second person in the list box on the left and press Search.
+5. * Press the correct person, so he/she is selected.
+6. * Select the Relation tab on the right.
+7. * Select the number of generations you want to search for possible blood relations (higher values means it is slower).
+8. * Press Analyse.
+9. * Progress will be shown at the bottom. 
+10. * When done any found relations will be shown on the right
 
 
 ## Software dependencies
