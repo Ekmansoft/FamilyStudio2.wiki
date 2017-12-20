@@ -17,22 +17,22 @@ For a ready-built version, see http://endian.net/FamilyStudio/publish.htm
 
 Todo: It doesn't have that great support for presenting trees in different forms, etc..
 
-Getting Started
+## Getting Started
 TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
 
-Installation process
+## Installation process
 
 For using the geni.com interface, you need to create a geni app key at https://www.geni.com/platform/developer/apps This app key includes an app id and an app secret that needs to be entered in the registry as strings at HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppId HKEY_CURRENT_USER\Software\endian.net\FamilyStudio\GeniAppSecret
 Software dependencies
 
-Latest releases
+## Latest releases
 
-API references
+## API references
 
-Build and Test
+## Build and Test
 TODO: Describe and show how to build your code and run the tests.
 
-Contribute
+## Contribute
 TODO: Explain how other users and developers can contribute to make your code better.
 
 If you want to learn more about creating good readme files then refer the following guidelines. You can also seek inspiration from the below readme files:
