@@ -13,6 +13,7 @@ The goal in the development has not been on the basic parts such as entering peo
 * Saving and reading an internal file format (xml so far).
 * Comparing whole trees from any source. Suspicious matches can easily be compared for easy manual transfer between the trees.
 * Sanity check of any tree to a limited number of generations up to 19 generations, or an infinite number of generations. Note that this can take quite some time if running against a web tree and many generations are selected.
+
 For a ready-built version, see http://endian.net/FamilyStudio/publish.htm
 
 Todo: It doesn't have that great support for presenting trees in different forms, etc..
