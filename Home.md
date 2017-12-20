@@ -44,6 +44,17 @@ Go to http://endian.net/FamilyStudio/publish.htm and start installation
 3. * Select a gedcom tree in the first drop-down box.
 4. * Select the second tree (gedcom or geni) in the seciond drop down box.
 5. * Press the Compare button
+6. * (Note that this can also be used to find duplicates by selecting the same gedcom in both drop-down boxes)
+
+## Checking your tree for sanity errors
+1. * Open a tree (geni or gedcom) as described above.
+2. * Select the main person (proband) you want to start the check from.
+3. * Select the Completeness tab in the right half of your tree window.
+4. * Select the number of generations you want to go check the ancestors of the main person (5-10 recommended).
+5. * Select the number of descendants you want to check from each ancestor (0-3 recommended).
+6. * Optional: Press Settings and select the settings you want to use for your analysis.
+7. * Press Analyze (This will take some time, especially using a web data source such as geni.com, so starting with around 5 generations of ancestors and and 2 generations descendants could be a good idea).
+
 
 ## Software dependencies
 
