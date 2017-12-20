@@ -71,16 +71,24 @@ Go to http://endian.net/FamilyStudio/publish.htm and start installation
 
 
 ## Software dependencies
+* FamilyStudio2 currently depends on .NET Framework 4.6.1
 
 ## Latest releases
 
 ## API references
 
 ## Build and Test
-TODO: Describe and show how to build your code and run the tests.
+1. * Download git
+2. * Open FamilyStudio2.sln in Microsoft Visual Studio Community 2015 or 2017
+3. * Press Build Solution (F6)
+3. * Press Start Debugging (F5)
 
 ## Contribute
-TODO: Explain how other users and developers can contribute to make your code better.
+The program currently lacks some features like...
+ * Support for manually entering or editing people and families
+ * Support for manually merging people and families
+ * Support for manually splitting the tree.
+ * Support for printing family trees in different formats.
 
 If you want to learn more about creating good readme files then refer the following guidelines. You can also seek inspiration from the below readme files:
 
