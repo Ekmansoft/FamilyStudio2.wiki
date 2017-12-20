@@ -7,7 +7,7 @@ The goal in the development has not been on the basic parts such as entering peo
 ## Supported Features:
 
 * Importing and exporting GEDCOM files from any source.
-* Importing ANARKIV data files.
+* Importing ANARKIV data files (experimental).
 * Connecting to the web tree Geni.com live, and performing the same operations on Geni.com as on local trees (read-only).
 * Possibility to export cached data from geni.com as native or gedcom files.
 * Saving and reading an internal file format (xml so far).
